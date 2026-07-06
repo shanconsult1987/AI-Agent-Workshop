@@ -54,9 +54,6 @@ Customer Feedback
  Classifier Agent
         │
         ▼
- Recommendation Agent
-        │
-        ▼
  Final Response
 ```
 
@@ -72,7 +69,6 @@ The application demonstrates how multiple AI agents collaborate using **Sequenti
 ├── Workshop Instructions.docx            # Step-by-step hands-on lab
 ├── Workshop Details.docx                 # Course overview, agenda & audience
 ├── README.md
-└── (Source code / sample application)
 ```
 
 ---
